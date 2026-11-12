@@ -1,0 +1,13 @@
+The map has no version numbers. Builds are named by letter (build-zf, build-zh, build-zj), and each Workshop update has a change notes file named by date and letter in `workshop/`.
+
+| Date | Build | What changed |
+|---|---|---|
+| 2026-11-11 | build-zj | Garage pylons as tapered blocks with a red band and white stripe; a full generator set. Not yet uploaded. |
+| 2026-11-11 | build-zh | Pylons, generator, debris, per-room wall bands. |
+| 2026-11-11 | build-zf | Rope landings cleared. On the Workshop. |
+| 2026-11-11 | build-ze | Lit accents in rooms 2, 6 and 8. |
+| 2026-11-11 | build-zd | Wall bands and strips stop at doors. |
+| 2026-11-11 | | Shootable set pieces, reinforcements, spike strips, camera reaching every corner, room sizes, Madness dressing. |
+| 2026-11-10 | | First build: all ten rooms generated, scene lint clean, deployed. |
+
+The Workshop's Change Notes tab has every uploaded update; the [commit history](https://github.com/m4bwav/nexus-prominence/commits/main) has every change.

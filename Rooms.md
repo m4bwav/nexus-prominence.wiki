@@ -1,0 +1,35 @@
+Ten rooms, left to right; each door chains to the next. Difficulty climbs as you go: guards start unaware, then hunt you, then come in shooting. Every room has a Nexus weapon lying near the entrance, and ammo and med cabinets wait before the hard rooms. Rooms differ in size, and the camera pans to reach every corner.
+
+| # | Room | Set | Enemies (alert) | Stations | Floor pickup | Difficulty |
+|---|---|---|---|---|---|---|
+| 1 | Street checkpoint | Small room, wide window over the red city | 2 agents with rifles (unaware) | Ammo | R_NN57 pistol | Easy |
+| 2 | Wanted hall | Wanted posters, display case, floor hatches | 3 agents, 1 sword scout (unaware) | - | M_SwordNexus | Easy |
+| 3 | Controls office | Desks, cabinets, "CONTROLS" door | 2 agents, 1 support (unaware) | - | R_NM46 SMG | Easy |
+| 4 | Cargo bay | Strapped crates, pallets, striped floor | 2 riot guards, 2 agents, 1 soldat (hunting) | Med cabinet, grenade ammo | Shield_RiotLight | Hard |
+| 5 | Sniper loft | Ladder and ledge snipers | 2 scouts with battle rifles, 2 agents (hunting) | - | R_Hrifle_NFAL | Medium |
+| 6 | Shutter garage | Roll-up shutter, vending machine, concrete pylons, generator set | 2 engineers, 2 agents (hunting) | Ammo | R_NZucker | Medium |
+| 7 | Spotlight corridor | Long, narrow, red spotlights, little cover | 4 agents, 1 riot guard (combat) | Med cabinet, ammo | R_Nc762 rifle | Hard |
+| 8 | Locker room | Tight room, lockers | 1 riot guard, 2 agents (combat) | - | M_SwordNexus | Medium |
+| 9 | Break room | Tables, counter, menu board | 3 agents, 1 support, 1 scientist (combat) | Med cabinet | R_NS-V.10 | Hard |
+| 10 | Control tower | Monitor wall, server racks | 2 soldats, 2 riot guards, 1 engineer, 2 agents (combat) | Med cabinet, ammo, grenade ammo | R_Hrifle_NFAL | Very hard (finale) |
+
+The player start and the Playground terminal are in room 1.
+
+## Weapons
+
+Enemies carry the game's own Nexus weapons: rifles at the street checkpoint, pistols and SMGs in the hall, riot guards with `Shield_RiotLight` and a pistol, soldats with `R_Hrifle_NFAL`, scouts and a few later agents with `M_SwordNexus`. Support, engineers and scientists keep their default weapons.
+
+## Set pieces you can shoot
+
+- Room 2: the display case glass shatters.
+- Room 7: the lamps go dark.
+- Room 10: the monitor wall cracks screen by screen.
+
+## Planned, not confirmed in play
+
+These are in the map but not yet seen working in game:
+
+- Reinforcements from spawn-only doors: room 4 a three-agent rappel team, room 7 four agents from two vents, room 10 a final squad (agents, riot guards and soldats, at most six on screen) from a vent and two rappel lines.
+- Timed spike strips on hazard-striped plates in rooms 6 and 7.
+
+If you see them work, or not, say so in the Workshop comments or the [issues](https://github.com/m4bwav/nexus-prominence/issues).
