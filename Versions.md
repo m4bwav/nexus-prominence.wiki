@@ -2,6 +2,7 @@ The map has no version numbers. Builds are named by letter (build-zf, build-zh, 
 
 | Date | Build | What changed |
 |---|---|---|
+| 2026-11-14 | build-zm | Walls and floors carry tiled outlined metal panels and floor slabs; crates are modelled crates with framed edges. In development, not played or uploaded. |
 | 2026-11-14 | build-zl | The Playground control room booth no longer shows in the street checkpoint (no in-map spawn or stage menu). In development, not played or uploaded. |
 | 2026-11-14 | build-zk | Backup through every room's side doors; the rappel, vent and tower waves arrive mid-fight. In development, not played or uploaded. |
 | 2026-11-11 | build-zj | Garage pylons as tapered blocks with a red band and white stripe; a full generator set. Not yet uploaded. |

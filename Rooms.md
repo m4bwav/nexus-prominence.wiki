@@ -38,3 +38,9 @@ These are in the map but not yet seen working in game:
 - Timed spike strips on hazard-striped plates in rooms 6 and 7.
 
 If you see them work, or not, say so in the Workshop comments or the [issues](https://github.com/m4bwav/nexus-prominence/issues).
+
+## Surfaces (build zm, in development)
+
+From build zm the walls and floors are no longer flat colour: they carry tiling outlined metal wall panels and floor slabs in the same gray-and-red look, and the crates are modelled crates with framed edges. Not on the Workshop yet.
+
+![Room 4 of build zm, the cargo bay with tiled floor and wall panels](https://raw.githubusercontent.com/m4bwav/nexus-prominence/main/renders/room-4-2026-11-14zm.jpg)
