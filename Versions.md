@@ -2,6 +2,7 @@ The map has no version numbers. Builds are named by letter (build-zf, build-zh, 
 
 | Date | Build | What changed |
 |---|---|---|
+| 2026-11-14 | build-zn | Each room its own place: lighter mid-gray walls and floors, a light level that rises and falls along the raid, one landmark per room, lit bars over the way in and the way on. In development, not played or uploaded. |
 | 2026-11-14 | build-zm | Walls and floors carry tiled outlined metal panels and floor slabs; crates are modelled crates with framed edges. In development, not played or uploaded. |
 | 2026-11-14 | build-zl | The Playground control room booth no longer shows in the street checkpoint (no in-map spawn or stage menu). In development, not played or uploaded. |
 | 2026-11-14 | build-zk | Backup through every room's side doors; the rappel, vent and tower waves arrive mid-fight. In development, not played or uploaded. |
