@@ -2,6 +2,9 @@ The map has no version numbers. Builds are named by letter (build-zf, build-zh, 
 
 | Date | Build | What changed |
 |---|---|---|
+| 2026-11-14 | build-zs | The walls are the map's own panels, not the editor sample's mesh; same rooms, doors and camera (toggle `MapWalls`). Round 10 made no map change, so zs is the build for the end test. In development, not played or uploaded. |
+| 2026-11-14 | build-zr | The spotlight corridor is dark red instead of near black and the shutter garage red-brown, graded from the film (toggle `FilmSeams`). In development, not played or uploaded. |
+| 2026-11-14 | build-zq | No room holds more enemies than the film, backup included (2, 4, 3, 7, 4, 3, 5, 3, 4, 5); modelled console, vending machines and fridge; the office's red window as tall as the film's. In development, not played or uploaded. |
 | 2026-11-14 | build-zp | Every room its own fight, staged from the film: ambush, walk-in, desks, shield wall, sniper, breather, gauntlet, close quarters, false calm, last stand (toggle `StagedFights`). Garage, break room and tower start with fewer guards, inside the film count. In development, not played or uploaded. |
 | 2026-11-14 | build-zo | Modelled counter, desk, lockers, bench and cabinet in place of plain boxes; warmer film grades in the office, sniper loft and locker room; Workshop text says how the map was made. In development, not played or uploaded. |
 | 2026-11-14 | build-zn | Each room its own place: lighter mid-gray walls and floors, a light level that rises and falls along the raid, one landmark per room, lit bars over the way in and the way on. In development, not played or uploaded. |
