@@ -29,7 +29,10 @@ Enemies carry the game's own Nexus weapons: rifles at the street checkpoint, pis
 
 These are in the map but not yet seen working in game:
 
-- Reinforcements from spawn-only doors: room 4 a three-agent rappel team, room 7 four agents from two vents, room 10 a final squad (agents, riot guards and soldats, at most six on screen) from a vent and two rappel lines.
+- Reinforcements from spawn-only doors: room 4 a three-agent rappel team, room 7 four agents from two vents, room 10 a final squad (agents, riot guards and soldats) from a vent and two rappel lines.
+- In development (build zk, not on the Workshop yet): these three waves arrive mid-fight instead of after the room is empty, and every room sends a small squad of backup through its side doors once the guards thin out. Rooms 1-3 send theirs only after the alarm. Backup per room: 2, 3, 3, 3, 2, 3, 3, 2, 4, 4.
+
+![Rooms 4, 7 and 10 of build zk, where the reinforcement waves arrive](https://raw.githubusercontent.com/m4bwav/nexus-prominence/main/renders/rooms-4-7-10-2026-11-14zk.jpg)
 - Timed spike strips on hazard-striped plates in rooms 6 and 7.
 
 If you see them work, or not, say so in the Workshop comments or the [issues](https://github.com/m4bwav/nexus-prominence/issues).

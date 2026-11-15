@@ -2,6 +2,7 @@ The map has no version numbers. Builds are named by letter (build-zf, build-zh, 
 
 | Date | Build | What changed |
 |---|---|---|
+| 2026-11-14 | build-zk | Backup through every room's side doors; the rappel, vent and tower waves arrive mid-fight. In development, not played or uploaded. |
 | 2026-11-11 | build-zj | Garage pylons as tapered blocks with a red band and white stripe; a full generator set. Not yet uploaded. |
 | 2026-11-11 | build-zh | Pylons, generator, debris, per-room wall bands. |
 | 2026-11-11 | build-zf | Rope landings cleared. On the Workshop. |
