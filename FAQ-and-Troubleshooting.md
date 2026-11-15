@@ -14,7 +14,7 @@ This is an early test build, and these are the reports it needs. Post them in th
 
 ## Do the reinforcements and spike strips work?
 
-Not confirmed in play yet. The game's code says the waves fire, but in the Workshop build they only come once most of the room is cleared; build zk (in development) brings them in mid-fight and adds backup through every side door. See [Rooms](Rooms#planned-not-confirmed-in-play).
+Not confirmed in play yet. The game's code says the waves fire, but in the Workshop build they only come once most of the room is cleared; build zk (in development) brings them in mid-fight and adds backup through every side door. Build zq (round 7) keeps backup only where the film shows it and sizes every room to the film's count. See [Rooms](Rooms#planned-not-confirmed-in-play).
 
 ## Does it use art from the video?
 
