@@ -47,3 +47,21 @@ From build zm the walls and floors are no longer flat colour: they carry tiling 
 ![Room 4 of build zm, the cargo bay with tiled floor and wall panels](https://raw.githubusercontent.com/m4bwav/nexus-prominence/main/renders/room-4-2026-11-14zm.jpg)
 
 Since build-zp each room is staged as its own fight (toggle `StagedFights` in the generator): where each enemy stands and faces, its alertness, weapon and one game behaviour (Camper, HoldCover, Defensive, Hunter, Runner). Not played yet. Plan of every room from above: ![Fight plan, build zp](https://raw.githubusercontent.com/m4bwav/nexus-prominence/main/renders/fights-2026-11-14zp.png)
+
+## Props, film counts and own walls (builds zq to zs, in development)
+
+None of these builds is on the Workshop yet and none has been played; each sits behind its own toggle in the generator.
+
+- **Build zq (round 7):** no room holds more enemies than the film, backup included (2, 4, 3, 7, 4, 3, 5, 3, 4, 5). The garage console, both vending machines and the break room fridge are modelled props; the office's red window is as tall as the film's. Toggles `FilmTotals`, `MoreModelledProps`, `FilmRedFields`.
+
+![Room 3 of builds zp and zq, the controls office with the taller red window](https://raw.githubusercontent.com/m4bwav/nexus-prominence/main/renders/room-3-zp-vs-zq-2026-11-14zq.jpg)
+
+- **Build zr (round 8):** the spotlight corridor is dark red instead of near black, and the shutter garage is red-brown, both graded from the film. Toggle `FilmSeams`.
+
+![Room 7 of builds zq and zr, the spotlight corridor lifted to dark red](https://raw.githubusercontent.com/m4bwav/nexus-prominence/main/renders/room-7-zq-vs-zr-2026-11-14zr.jpg)
+
+- **Build zs (round 9):** the walls are the map's own panels, no longer the editor sample room's mesh. The sample's collider stays, so room sizes, doors and the camera are the same. Toggle `MapWalls`.
+
+![Room 1 of build zs, the street checkpoint drawn with the map's own walls](https://raw.githubusercontent.com/m4bwav/nexus-prominence/main/renders/room-1-map-walls-2026-11-14zs.jpg)
+
+Every toggle, the round that added it, its default and how to undo it: [toggle table](https://github.com/m4bwav/nexus-prominence/blob/main/ai-docs/notes/2026-11-14-toggle-table.md).
