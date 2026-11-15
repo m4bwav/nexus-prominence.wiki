@@ -13,7 +13,9 @@ Ten rooms, left to right; each door chains to the next. Difficulty climbs as you
 | 9 | Break room | Tables, counter, menu board | 3 agents, 1 support, 1 scientist (combat) | Med cabinet | R_NS-V.10 | Hard |
 | 10 | Control tower | Monitor wall, server racks | 2 soldats, 2 riot guards, 1 engineer, 2 agents (combat) | Med cabinet, ammo, grenade ammo | R_Hrifle_NFAL | Very hard (finale) |
 
-The player start and the Playground terminal are in room 1.
+The player start is in room 1. In the Workshop build room 1 also holds the Playground control room, a white booth seen through the back wall. In development (build zl, not on the Workshop yet) it is gone: the street checkpoint shows its whole red skyline, and there is no spawn or stage menu inside the map.
+
+![Room 1 of build zl, the street checkpoint with no control room window (editor render; the booth only ever showed in game)](https://raw.githubusercontent.com/m4bwav/nexus-prominence/main/renders/room-1-2026-11-14zl.jpg)
 
 ## Weapons
 
@@ -30,7 +32,7 @@ Enemies carry the game's own Nexus weapons: rifles at the street checkpoint, pis
 These are in the map but not yet seen working in game:
 
 - Reinforcements from spawn-only doors: room 4 a three-agent rappel team, room 7 four agents from two vents, room 10 a final squad (agents, riot guards and soldats) from a vent and two rappel lines.
-- In development (build zk, not on the Workshop yet): these three waves arrive mid-fight instead of after the room is empty, and every room sends a small squad of backup through its side doors once the guards thin out. Rooms 1-3 send theirs only after the alarm. Backup per room: 2, 3, 3, 3, 2, 3, 3, 2, 4, 4.
+- In development (build zk, not on the Workshop yet): these three waves arrive mid-fight instead of after the room is empty, and every room sends a small squad of backup through its side doors once the guards thin out. Rooms 1-3 send theirs only after the alarm. Backup per room: 2, 3, 3, 3, 2, 3, 3, 2, 4, 4. Build zl follows the film more closely: backup only in rooms 2, 4, 7 and 10, where the film shows enemies walking in; the other rooms keep their side doors shut, and the street checkpoint is exactly 2 agents.
 
 ![Rooms 4, 7 and 10 of build zk, where the reinforcement waves arrive](https://raw.githubusercontent.com/m4bwav/nexus-prominence/main/renders/rooms-4-7-10-2026-11-14zk.jpg)
 - Timed spike strips on hazard-striped plates in rooms 6 and 7.

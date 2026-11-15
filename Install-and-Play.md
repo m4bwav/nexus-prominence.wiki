@@ -15,7 +15,7 @@ The normal release build does not load mods. In Steam, right-click MADNESS: Proj
 ## Play
 
 1. Start the Playground.
-2. Open the Playground terminal and load Nexus Prominence.
+2. Open the Playground terminal, set the difficulty there, and load Nexus Prominence. From build zl on the map has no terminal of its own: change difficulty back in the Default Chamber, and leave through the pause menu.
 3. You start in room 1, the street checkpoint, beside the terminal. Each door leads to the next room and back.
 
 Updates arrive through Steam: resubscribe or restart the game to pick one up.
