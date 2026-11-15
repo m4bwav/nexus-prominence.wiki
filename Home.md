@@ -21,3 +21,5 @@ The requester asked for a template of the map in the fan collab "NEXUS: HANK RAI
 The map began inside [madnesswright](https://github.com/m4bwav/madnesswright), a modding toolkit for MADNESS: Project Nexus, as an example for its scenes skill. It moved to this repository on 2026-11-11 with its history. The toolkit still supplies `mpn.py` (scene lint, mod check, deploy, logs) and the skills that build and check the map, so a build expects a madnesswright clone next to this one.
 
 Author: m4bwav. Licence: see [LICENSE](https://github.com/m4bwav/nexus-prominence/blob/main/LICENSE).
+
+Source: [m4bwav/nexus-prominence](https://github.com/m4bwav/nexus-prominence). Made with [madnesswright](https://github.com/m4bwav/madnesswright).
