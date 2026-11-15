@@ -2,16 +2,16 @@ Ten rooms, left to right; each door chains to the next. Difficulty climbs as you
 
 | # | Room | Set | Enemies (alert) | Stations | Floor pickup | Difficulty |
 |---|---|---|---|---|---|---|
-| 1 | Street checkpoint | Small room, wide window over the red city | 2 agents with rifles (unaware) | Ammo | R_NN57 pistol | Easy |
-| 2 | Wanted hall | Wanted posters, display case, floor hatches | 3 agents, 1 sword scout (unaware) | - | M_SwordNexus | Easy |
-| 3 | Controls office | Desks, cabinets, "CONTROLS" door | 2 agents, 1 support (unaware) | - | R_NM46 SMG | Easy |
-| 4 | Cargo bay | Strapped crates, pallets, striped floor | 2 riot guards, 2 agents, 1 soldat (hunting) | Med cabinet, grenade ammo | Shield_RiotLight | Hard |
-| 5 | Sniper loft | Ladder and ledge snipers | 2 scouts with battle rifles, 2 agents (hunting) | - | R_Hrifle_NFAL | Medium |
-| 6 | Shutter garage | Roll-up shutter, vending machine, concrete pylons, generator set | 2 engineers, 2 agents (hunting) | Ammo | R_NZucker | Medium |
-| 7 | Spotlight corridor | Long, narrow, red spotlights, little cover | 4 agents, 1 riot guard (combat) | Med cabinet, ammo | R_Nc762 rifle | Hard |
-| 8 | Locker room | Tight room, lockers | 1 riot guard, 2 agents (combat) | - | M_SwordNexus | Medium |
-| 9 | Break room | Tables, counter, menu board | 3 agents, 1 support, 1 scientist (combat) | Med cabinet | R_NS-V.10 | Hard |
-| 10 | Control tower | Monitor wall, server racks | 2 soldats, 2 riot guards, 1 engineer, 2 agents (combat) | Med cabinet, ammo, grenade ammo | R_Hrifle_NFAL | Very hard (finale) |
+| 1 | Street checkpoint | Small room, wide window over the red city | 2 agents with rifles, backs turned at the far barrier (unaware): ambush | Ammo | R_NN57 pistol | Easy |
+| 2 | Wanted hall | Wanted posters, display case, floor hatches | 3 agents on the poster wall; the sword scout walks in by a side door (unaware): walk-in | - | M_SwordNexus | Easy |
+| 3 | Controls office | Desks, cabinets, "CONTROLS" door | 2 agents, 1 support at the desks, facing their screens, holding cover (unaware) | - | R_NM46 SMG | Easy |
+| 4 | Cargo bay | Strapped crates, pallets, striped floor | 2 riot guards in front, 2 agents and a soldat behind on the crates (hunting): shield wall | Med cabinet, grenade ammo | Shield_RiotLight | Hard |
+| 5 | Sniper loft | Ladder and ledge snipers | 1 sniper scout who camps the ledge, 1 sword scout who rushes, 2 agents in cover (hunting) | - | R_Hrifle_NFAL | Medium |
+| 6 | Shutter garage | Roll-up shutter, vending machine, concrete pylons, generator set | 2 engineers at the console, 1 agent by the shutter (unaware): breather | Ammo | R_NZucker | Medium |
+| 7 | Spotlight corridor | Long, narrow, red spotlights, little cover | 4 agents down the corridor, a riot guard blocking the middle (combat): gauntlet | Med cabinet, ammo | R_Nc762 rifle | Hard |
+| 8 | Locker room | Tight room, lockers | 1 riot guard, 2 agents who rush you (combat): close quarters | - | M_SwordNexus | Medium |
+| 9 | Break room | Tables, counter, menu board | 2 agents, 1 support, 1 scientist on break (unaware): false calm | Med cabinet | R_NS-V.10 | Hard |
+| 10 | Control tower | Monitor wall, server racks | 2 soldats holding the far desks, 1 riot guard, 1 engineer, then backup (combat): last stand | Med cabinet, ammo, grenade ammo | R_Hrifle_NFAL | Very hard (finale) |
 
 The player start is in room 1. In the Workshop build room 1 also holds the Playground control room, a white booth seen through the back wall. In development (build zl, not on the Workshop yet) it is gone: the street checkpoint shows its whole red skyline, and there is no spawn or stage menu inside the map.
 
@@ -44,3 +44,5 @@ If you see them work, or not, say so in the Workshop comments or the [issues](ht
 From build zm the walls and floors are no longer flat colour: they carry tiling outlined metal wall panels and floor slabs in the same gray-and-red look, and the crates are modelled crates with framed edges. Not on the Workshop yet.
 
 ![Room 4 of build zm, the cargo bay with tiled floor and wall panels](https://raw.githubusercontent.com/m4bwav/nexus-prominence/main/renders/room-4-2026-11-14zm.jpg)
+
+Since build-zp each room is staged as its own fight (toggle `StagedFights` in the generator): where each enemy stands and faces, its alertness, weapon and one game behaviour (Camper, HoldCover, Defensive, Hunter, Runner). Not played yet. Plan of every room from above: ![Fight plan, build zp](https://raw.githubusercontent.com/m4bwav/nexus-prominence/main/renders/fights-2026-11-14zp.png)
